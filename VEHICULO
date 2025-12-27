@@ -1,0 +1,26 @@
+class Vehiculo:
+    def mover(self):
+        """
+        Método genérico que define la acción de movimiento.
+        """
+        print("El vehículo se está desplazando.")
+
+class JEPETA(Vehiculo):
+    def mover(self):
+        """
+        Versión específica para una jepeta.
+        """
+        print("la jepeta se desplaza por la carretera usando un motor.")
+
+class Bicicleta(Vehiculo):
+    def mover(self):
+        """
+        Versión específica para una bicicleta.
+        """
+        print("La bicicleta se desplaza por la ciclovía mediante el pedaleo.")
+
+# Ejemplo de uso:
+mis_vehiculos = [JEPETA(), Bicicleta()]
+
+for v in mis_vehiculos:
+    v.mover()

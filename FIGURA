@@ -1,0 +1,32 @@
+import math
+
+class Figura:
+    def area(self):
+        """
+        Método base. En una aplicación real, se podría lanzar un 
+        NotImplementedError para forzar a las clases hijas a definirlo.
+        """
+        pass
+
+class Circulo(Figura):
+    def __init__(self, radio):
+        self.radio = radio
+
+    def area(self):
+        # Fórmula: π * radio²
+        return math.pi * (self.radio ** 2)
+
+class Cuadrado(Figura):
+    def __init__(self, lado):
+        self.lado = lado
+
+    def area(self):
+        # Fórmula: lado * lado
+        return self.lado * self.lado
+
+# Ejemplo de uso:
+mi_circulo = Circulo(5)
+mi_cuadrado = Cuadrado(4)
+
+print(f"Área del círculo: {mi_circulo.area():.2f}")
+print(f"Área del cuadrado: {mi_cuadrado.area()}")

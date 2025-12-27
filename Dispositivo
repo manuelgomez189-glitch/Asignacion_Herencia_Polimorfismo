@@ -1,0 +1,27 @@
+class Dispositivo:
+    def encender(self):
+        """
+        Método base para todos los dispositivos.
+        """
+        print("Iniciando sistema del dispositivo...")
+
+class Laptop(Dispositivo):
+    def encender(self):
+        """
+        Comportamiento específico para una Laptop.
+        """
+        print("Laptop: Pantalla encendida. Cargando sistema operativo y revisando batería.")
+
+class Telefono(Dispositivo):
+    def encender(self):
+        """
+        Comportamiento específico para un Teléfono.
+        """
+        print("Teléfono: Vibrando. Mostrando logotipo de la marca y buscando señal de red.")
+
+# Ejemplo de uso:
+dispositivos = [Laptop(), Telefono()]
+
+for d in dispositivos:
+    d.encender()
+    

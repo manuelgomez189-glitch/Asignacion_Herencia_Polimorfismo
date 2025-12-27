@@ -1,0 +1,36 @@
+class Empleado:
+    def __init__(self, nombre, salario):
+        """
+        Clase base con los atributos comunes.
+        """
+        self.nombre = nombre
+        self.salario = salario
+
+    def describir(self):
+        print(f"Empleado: {self.nombre} | Salario Base: ${self.salario}")
+
+class Gerente(Empleado):
+    def calcular_bono(self):
+        """
+        El bono del Gerente es el 20% de su salario.
+        """
+        bono = self.salario * 0.20
+        return bono
+
+class Tecnico(Empleado):
+    def calcular_bono(self):
+        """
+        El bono del Técnico es un monto fijo de $500.
+        """
+        bono = 500
+        return bono
+
+# Ejemplo de uso:
+gerente_ventas = Gerente("JOSE MANUEL GOMEZ", 50000)
+tecnico_sistemas = Tecnico("LUIS GERMOSEN", 30000)
+
+# Mostrar resultados
+for emp in [gerente_ventas, tecnico_sistemas]:
+    emp.describir()
+    print(f"Bono asignado: ${emp.calcular_bono()}")
+    print("-" * 30)

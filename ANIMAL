@@ -1,0 +1,29 @@
+class Animal:
+    def hablar(self):
+        """
+        Método genérico que será sobrescrito por las clases hijas.
+        """
+        print("Este animal emite un sonido.")
+
+class Perro(Animal):
+    def hablar(self):
+        """
+        Sobrescribe el método hablar para el caso específico del perro.
+        """
+        print("¡Guau! ¡Guau!")
+
+class Gato(Animal):
+    def hablar(self):
+        """
+        Sobrescribe el método hablar para el caso específico del gato.
+        """
+        print("¡Miau! ¡Miau!")
+
+# Ejemplo de uso:
+animal_generico = Animal()
+mi_perro = Perro()
+mi_gato = Gato()
+
+animal_generico.hablar()  # Salida: Este animal emite un sonido.
+mi_perro.hablar()         # Salida: ¡Guau! ¡Guau!
+mi_gato.hablar()          # Salida: ¡Miau! ¡Miau!
